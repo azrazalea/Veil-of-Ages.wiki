@@ -59,57 +59,58 @@ While the primary focus is on the necromancer gameplay, the architecture support
 ## Development Strategy
 Phased approach with increasing complexity:
 
-Phase 1: Core Mechanics
+### Phase 1: Core Mechanics
 
-Basic grid/tile system
-Tick-based simulation system
-Player character control
-Simple building placement
-
-
-Phase 2: Entity Framework
-
-Character stats and attributes
-Basic AI behaviors
-Inventory system
-Rudimentary needs system
+* Basic grid/tile system
+* Tick-based simulation system
+* Player character control
+* Simple building placement
 
 
-Phase 3: Necromancy Systems
+### Phase 2: Entity Framework
 
-Spell casting mechanics
-Undead creation and control
-Magic progression and research
-Specialization paths
-
-
-Phase 4: Personality Implementation
-
-Trait-based character attributes
-Needs and desires system
-Relationship networks
-Decision-making AI based on personality
+* Character stats and attributes
+* Basic AI behaviors
+* Inventory system
+* Rudimentary needs system
 
 
-Phase 5: Kingdom Management
+### Phase 3: Necromancy Systems
 
-Resource gathering and processing
-Advanced building functionality
-Population management
-Economy system
-
-
-Phase 6: Progression and Choices
-
-Level-up style system with meaningful choices
-Story/event system with moral decisions
-Consequences system for choices
-Multiple development paths
+* Spell casting mechanics
+* Undead creation and control
+* Magic progression and research
+* Specialization paths
 
 
-Phase 7: Multi-Faction Framework (Long-term)
+### Phase 4: Personality Implementation
 
-Abstract faction system supporting various ideologies/themes
-AI controllers for all faction types
-Diplomatic relationships and interactions between factions
-Nature-based and other thematic factions as alternatives to necromancer
+* Trait-based character attributes
+* Needs and desires system
+* Relationship networks
+* Decision-making AI based on personality
+
+
+### Phase 5: Kingdom Management
+
+* Resource gathering and processing
+* Advanced building functionality
+* Population management
+* Economy system
+* Map system for strategic planning
+
+
+### Phase 6: Progression and Choices
+
+* Level-up style system with meaningful choices
+* Story/event system with moral decisions
+* Consequences system for choices
+* Multiple development paths
+
+
+### Phase 7: Multi-Faction Framework (Long-term)
+
+* Abstract faction system supporting various ideologies/themes
+* AI controllers for all faction types
+* Diplomatic relationships and interactions between factions
+* Nature-based and other thematic factions as alternatives to necromancer
