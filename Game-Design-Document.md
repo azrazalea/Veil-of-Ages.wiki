@@ -11,6 +11,7 @@ While the primary focus is on the necromancer gameplay, the architecture support
 * Kingdom/settlement management with strategy elements and base building
 * Player character exists in the game world as an RPG character who can move around and develop
 * Followers (both living and undead) have personalities, needs, and desires - not just mindless pawns
+* Map system for long term planning/strategy and thinking about things you can't currently see
 
 ## Game Elements
 
