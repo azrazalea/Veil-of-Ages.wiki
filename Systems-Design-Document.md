@@ -128,7 +128,7 @@
 * Storage in building containers
 * Work orders for gathering
 
-### ## Building System
+### Building System
 
 * Pre-designed buildings in various styles
 * Modular construction for custom buildings
