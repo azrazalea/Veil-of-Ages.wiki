@@ -99,7 +99,7 @@ Phased approach with increasing complexity:
 * Population management
 * Economy system
 * Map system for strategic planning
-
+* Add the familiar system to extend player ability to affect their kingdom
 
 ### Phase 6: Progression and Choices
 
