@@ -44,6 +44,7 @@ While the primary focus is on the necromancer gameplay, the architecture support
   * Various methods to gain vision of more of the game world, including magic and direct minion control
 * Player has limitations on their ability to tell other entities, including their own citizens, what to do.
   * By default, you must be close enough to be able to speak to an entity to give them orders
+  * To make this easier, every faction has a easy to obtain/free "familiar" for the leader that can relay orders between citizens/intermediaries for the player at a relatively swift speed and report back responses and observations.
   * Using intermediaries (like supervisors/other leaders) and public communications methods becomes necessary
 * The kingdom must take care of its citizens, and if they don't then the citizens will ignore player orders to take care of themselves
   * Living citizens will take care of their own basic needs (including buildings) if the kingdom does not provide, and will not work for the kingdom until these are met
