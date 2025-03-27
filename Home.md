@@ -1,1 +1,1 @@
-Welcome to the Veil-of-Ages wiki!
+Welcome to the Veil of Ages: Whispers of Kalixoria wiki!
