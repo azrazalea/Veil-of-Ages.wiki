@@ -1,4 +1,4 @@
-# Veil of Ages - Developer Documentation
+# Veil of Ages: Whispers of Kalixoria - Developer Documentation
 ## Document Structure
 
 * [Game Design Document (GDD)](https://github.com/azrazalea/Veil-of-Ages/wiki/_new#game-design-document)
