@@ -40,22 +40,28 @@ Create a game that simulates the experience of being a necromancer running a kin
 
 ### **Activity-Priority Control System**
 
-* Control your character through a strategic activity queue rather than direct moment-to-moment control
-  * Right-click on objects and entities to reveal contextual actions
-  * Activities display estimated completion time and resource requirements
-  * Queue visualized with drag-and-drop reordering
-* Create and customize autonomy profiles to guide character behavior
-  * Set thresholds for addressing various needs
-  * Configure reaction policies for different events
-  * Save and quickly switch between profiles based on situation
-* Set high-level directives that your character autonomously works to achieve
-  * Character determines best sequence of activities to meet goals
-  * Progress tracking and milestone notifications
-* Manual override mode for combat and precise control situations
-  * Time dilation options during manual control (slow-motion, pause)
-  * Tactical overlay showing environmental factors
-  * Quick return to autonomy with single button press
-* Visual feedback through character animations, thought bubbles, and status indicators
+-   Control your character through a strategic activity queue rather than direct moment-to-moment control
+    -   Right-click on objects and entities to reveal contextual actions
+    -   Activities display estimated completion time and resource requirements
+    -   Queue visualized with drag-and-drop reordering
+-   Create and customize autonomy profiles to guide character behavior
+    -   Set thresholds for addressing various needs
+    -   Configure reaction policies for different events
+    -   Save and quickly switch between profiles based on situation
+-   Set high-level directives that your character autonomously works to achieve
+    -   Character determines best sequence of activities to meet goals
+    -   Progress tracking and milestone notifications
+-   **Immediate Action Mode** - middle ground between queue and direct control
+    -   Temporarily pause ongoing queue to perform specific short-term actions
+    -   "Do this now, then resume" functionality for urgent but simple tasks
+    -   Character completes the immediate actions in sequence, then returns to previous queue
+    -   Perfect for quick adjustments without disrupting long-term plans
+-   Manual override mode for combat and precise control situations
+    -   Time dilation options during manual control (slow-motion, pause)
+    -   Tactical overlay showing environmental factors
+    -   Quick return to autonomy with single button press
+-   Visual feedback through character animations, thought bubbles, and status indicators
+
 
 ### **Combat System**
 
