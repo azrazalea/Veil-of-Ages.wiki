@@ -38,6 +38,62 @@ Create a game that simulates the experience of being a necromancer running a kin
 * Time-based resource consumption and production
 * Daily, monthly, and seasonal cycles affecting gameplay elements
 
+```mermaid
+graph TD
+    %% Title 
+    title[Player Character Control System]
+    style title fill:#f9f9f9,stroke:#999,stroke-width:1px,stroke-dasharray: 5 5,color:black
+
+    classDef autonomous fill:#d4f1f9,stroke:#05a,stroke-width:2px,color:black
+    classDef queue fill:#d5e8d4,stroke:#082,stroke-width:2px,color:black
+    classDef immediate fill:#ffe6cc,stroke:#d79b00,stroke-width:2px,color:black
+    classDef manual fill:#f8cecc,stroke:#b85450,stroke-width:2px,color:black
+    classDef ui fill:#e1d5e7,stroke:#9673a6,stroke-width:2px,color:black
+
+    %% Main Control Modes
+    AutonomyProfiles[Autonomy Profiles<br>Character acts based on priorities]
+    ActivityQueue[Activity Queue<br>Ordered sequence of specific tasks]
+    ImmediateAction[Immediate Action Mode<br>Do this now, then resume queue]
+    ManualOverride[Manual Override<br>Direct moment-to-moment control]
+
+    AutonomyProfiles -->|Influences priorities<br>and decision-making| ActivityQueue
+    ActivityQueue -->|"I need to do this first!"| ImmediateAction
+    ImmediateAction -->|Tasks completed| ActivityQueue
+    ActivityQueue -->|Precise control needed| ManualOverride
+    ImmediateAction -->|Situation requires<br>direct control| ManualOverride
+    ManualOverride -->|Situation resolved| ActivityQueue
+    
+    %% UI Elements connected to these modes
+    ProfileEditor[Profile Editor<br>Configure behavior thresholds]
+    QueueManager[Queue Manager<br>Add/remove/reorder tasks]
+    DirectiveSystem[Directive System<br>Set high-level goals]
+    VisualFeedback[Visual Feedback<br>Animations & indicators]
+
+    ProfileEditor -->|Create and modify<br>behavior profiles| AutonomyProfiles
+    QueueManager -->|Directly manage<br>task sequence| ActivityQueue
+    DirectiveSystem -->|Generates activities<br>to achieve goals| ActivityQueue
+    VisualFeedback -.->|Provides status information| ActivityQueue
+    VisualFeedback -.->|Shows current focus| AutonomyProfiles
+    
+    %% Examples and use cases
+    ExampleResearch[Example: Research Focus<br>Prioritizes study over eating]
+    ExampleQueue[Example: Craft potion, then read book]
+    ExampleImmediate[Example: Grab that rare ingredient]
+    ExampleManual[Example: Combat or precise interactions]
+
+    ExampleResearch -->|Type of| AutonomyProfiles
+    ExampleQueue -->|Type of| ActivityQueue
+    ExampleImmediate -->|Type of| ImmediateAction
+    ExampleManual -->|Type of| ManualOverride
+    
+    %% Styling
+    class AutonomyProfiles,ExampleResearch autonomous
+    class ActivityQueue,ExampleQueue,QueueManager queue
+    class ImmediateAction,ExampleImmediate immediate
+    class ManualOverride,ExampleManual manual
+    class ProfileEditor,VisualFeedback,DirectiveSystem ui
+```
+
 ### **Activity-Priority Control System**
 
 -   Control your character through a strategic activity queue rather than direct moment-to-moment control
