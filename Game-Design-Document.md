@@ -38,6 +38,8 @@ Create a game that simulates the experience of being a necromancer running a kin
 * Time-based resource consumption and production
 * Daily, monthly, and seasonal cycles affecting gameplay elements
 
+### **Activity-Priority Control System**
+
 ```mermaid
 graph TD
     %% Title 
@@ -93,8 +95,6 @@ graph TD
     class ManualOverride,ExampleManual manual
     class ProfileEditor,VisualFeedback,DirectiveSystem ui
 ```
-
-### **Activity-Priority Control System**
 
 -   Control your character through a strategic activity queue rather than direct moment-to-moment control
     -   Right-click on objects and entities to reveal contextual actions
