@@ -13,6 +13,45 @@ This document outlines the time system, need mechanics, and overall pacing desig
 - **Month**: 28 days
 - **Year**: 13 months (364 days)
 
+### Day/Night Cycle
+
+The day/night cycle is central to gameplay, especially for a necromancy-themed game where undead creatures thrive in darkness. Each 14-hour day is divided into four phases:
+
+| Phase | Duration | Description |
+|-------|----------|-------------|
+| Dawn  | 1 hour   | Sunrise transition, always hour 0 |
+| Day   | Varies   | Full daylight, safe for living |
+| Dusk  | 1 hour   | Sunset transition |
+| Night | Varies   | Darkness, undead advantage |
+
+#### Seasonal Variation
+
+Day and night lengths vary by season, creating strategic implications:
+
+| Season        | Day Hours | Night Hours | Dusk Starts | Night Starts |
+|---------------|-----------|-------------|-------------|--------------|
+| Spring/Autumn | 5         | 7           | Hour 6      | Hour 7       |
+| Summer        | 6         | 6           | Hour 7      | Hour 8       |
+| Winter        | 4         | 8           | Hour 5      | Hour 6       |
+
+This creates meaningful seasonal strategy:
+- **Summer**: Living factions have more active daylight hours
+- **Winter**: Undead factions thrive with extended darkness
+- **Spring/Autumn**: Balanced, but still favoring darkness (necromancy theme)
+
+#### Sunlight and Darkness
+
+Certain creatures are affected by light conditions:
+- **HasSunlight** (Dawn + Day): Dangerous for vampires, light-sensitive undead
+- **IsDark** (Dusk + Night): Safe for undead, reduced visibility for living
+
+#### Visual Representation
+
+The `DaylightLevel` property provides smooth transitions:
+- **Day**: 1.0 (full brightness)
+- **Dawn/Dusk**: Gradual transition (0.1 to 1.0 or 1.0 to 0.1)
+- **Night**: 0.1 (dim but not pitch black for gameplay)
+
 ### Tick System
 - **Game Tick**: Basic simulation update unit
 - **Tick Value**: 4.6 game seconds per tick
