@@ -1,5 +1,7 @@
 # **Technical Design Document**
 
+> **Note:** This document describes the full game vision. See [Current Features](Home) for what's implemented in the latest release.
+
 ## **Development Platform**
 
 ### **Godot Engine has been selected due to:**

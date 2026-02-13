@@ -1,5 +1,7 @@
 # **Systems Design Document**
 
+> **Note:** This document describes the full game vision. See [Current Features](Home) for what's implemented in the latest release.
+
 ## **Core Systems**
 
 ### **World System**

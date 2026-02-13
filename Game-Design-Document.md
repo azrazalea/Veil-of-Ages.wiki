@@ -1,5 +1,7 @@
 # **Game Design Document**
 
+> **Note:** This document describes the full game vision. See [Current Features](Home) for what's implemented in the latest release.
+
 ## **Project Vision**
 
 Create a game that simulates the experience of being a necromancer running a kingdom with both living and undead citizens. The game blends RPG character progression with base-building and strategic management, while allowing for moral choices and character development. While the primary focus is on the necromancer gameplay, the architecture supports multiple playable factions (such as nature-based factions) that could serve as either allies or enemies. The necromancer faction should also be implementable as an AI-controlled ally or enemy, allowing for diverse gameplay experiences.

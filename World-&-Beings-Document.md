@@ -1,5 +1,7 @@
 # World & Beings Document
 
+> **Note:** This document describes the full game vision. See [Current Features](Home) for what's implemented in the latest release.
+
 ## Living Mortals (Stub Section)
 
 Standard TTRPG/fantasy races

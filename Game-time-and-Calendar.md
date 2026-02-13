@@ -1,5 +1,7 @@
 # Veil of Ages: Time and Needs System
 
+> **Note:** The time system fundamentals (calendar, day/night cycle, tick system, speed controls) are implemented. Need system details beyond hunger and energy are aspirational. See [Current Features](Home) for the latest release.
+
 This document outlines the time system, need mechanics, and overall pacing design for Veil of Ages.
 
 ## Time System Fundamentals
